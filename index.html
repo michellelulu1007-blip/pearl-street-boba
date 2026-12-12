@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pearl Street Boba</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 1.5rem;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #222;
+      background: #f7f7f7;
+    }
+
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: 2rem;
+    }
+
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    p {
+      margin: 0 0 0.65rem;
+      max-width: 36rem;
+    }
+
+    ul {
+      margin: 0 0 0.75rem;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.25rem;
+    }
+    body {
+      min-height: 100vh;
+      box-sizing: border-box;
+      color: #49372f;
+      background-color: #f7ecdb;
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22420%22%20height%3D%22420%22%20viewBox%3D%220%200%20420%20420%22%3E%0A%3Cg%20fill%3D%22%23593b32%22%20opacity%3D%22.18%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2255%22%20r%3D%229%22%2F%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2279%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%22360%22%20cy%3D%22260%22%20r%3D%2210%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22284%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22350%22%20r%3D%228%22%2F%3E%3C%2Fg%3E%0A%3Cg%20stroke%3D%22%23b895ab%22%20stroke-width%3D%222%22%20fill%3D%22%23e8c9dc%22%20opacity%3D%22.65%22%3E%3Crect%20x%3D%22300%22%20y%3D%2245%22%20width%3D%2229%22%20height%3D%2229%22%20rx%3D%226%22%20transform%3D%22rotate%2820%20315%2060%29%22%2F%3E%3Crect%20x%3D%2255%22%20y%3D%22290%22%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20transform%3D%22rotate%28-18%2071%20306%29%22%2F%3E%3C%2Fg%3E%0A%3Cg%20transform%3D%22translate%28105%2070%29%20rotate%28-12%2045%2070%29%22%20stroke%3D%22%239b7056%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%0A%3Cpath%20d%3D%22M48%200v40%22%20stroke%3D%22%23779b7c%22%20stroke-width%3D%229%22%2F%3E%0A%3Cpath%20d%3D%22M9%2039h77l-10%20104H20z%22%20fill%3D%22%23fdf4e4%22%2F%3E%0A%3Cpath%20d%3D%22M15%2066h65l-7%2073H23z%22%20fill%3D%22%23d8ad80%22%20stroke%3D%22none%22%2F%3E%0A%3Cpath%20d%3D%22M6%2039h83%22%20stroke-width%3D%228%22%2F%3E%0A%3Cg%20fill%3D%22%23624333%22%20stroke%3D%22none%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%22123%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2251%22%20cy%3D%22128%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%22119%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2243%22%20cy%3D%22110%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22103%22%20r%3D%226%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%0A%3Cg%20transform%3D%22translate%28265%20290%29%20rotate%2814%2032%2048%29%22%20stroke%3D%22%23ac8aa9%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%0A%3Cpath%20d%3D%22M37%20-22v35%22%20stroke%3D%22%23779b7c%22%20stroke-width%3D%227%22%2F%3E%0A%3Cpath%20d%3D%22M0%2010h64l-8%2083H8z%22%20fill%3D%22%23e4cbe6%22%2F%3E%0A%3Cpath%20d%3D%22M-3%2010h70%22%20stroke-width%3D%227%22%2F%3E%0A%3Cg%20fill%3D%22%2369506a%22%20stroke%3D%22none%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2277%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2279%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2268%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2262%22%20r%3D%226%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%0A%3Cg%20fill%3D%22%2399b69a%22%20opacity%3D%22.4%22%3E%3Cellipse%20cx%3D%22335%22%20cy%3D%22175%22%20rx%3D%229%22%20ry%3D%2220%22%20transform%3D%22rotate%2845%20335%20175%29%22%2F%3E%3Cellipse%20cx%3D%2275%22%20cy%3D%22225%22%20rx%3D%228%22%20ry%3D%2217%22%20transform%3D%22rotate%28-30%2075%20225%29%22%2F%3E%3C%2Fg%3E%0A%3C%2Fsvg%3E");
+      background-size: 420px 420px;
+    }
+    main {
+      max-width: 42rem;
+      margin: 1.5rem auto;
+      padding: clamp(1.5rem, 5vw, 3rem);
+      border: 1px solid #e4d3bd;
+      border-radius: 24px;
+      background: rgba(255, 252, 245, .95);
+      box-shadow: 0 12px 45px rgba(96, 65, 44, .12);
+    }
+    h1 { color: #4e3021; font-family: "Arial Black", Arial, sans-serif; font-weight: 900; font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.15; }
+    h2 { color: #36543b; font-family: "Arial Black", Arial, sans-serif; font-weight: 900; font-size: 1.4rem; }
+    @media (max-width: 540px) {
+      body { padding: 1rem; background-size: 300px 300px; }
+      main { margin: .5rem auto; padding: 1.5rem; }
+    }
+      main { max-width: 70rem; }
+    .hero { text-align: center; padding: 2rem 1rem; border-radius: 24px; background: #f4dbdf; border: 2px solid #49372f; box-shadow: 5px 5px 0 #49372f; margin-bottom: 2.5rem; }
+    .hero p { margin-left: auto; margin-right: auto; }
+    .eyebrow { display: inline-block; font-size: .75rem; letter-spacing: .14em; margin-bottom: 1rem; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.8rem); }
+    .owner { font-size: .85rem; }
+    .menu-link { display: inline-block; background: #36543b; color: #fffdf5; border-radius: 999px; padding: .8rem 1.3rem; margin-top: .7rem; text-decoration: none; }
+    .menu-link:hover { background: #243d28; }
+    .menu-link:focus-visible { outline: 3px solid #49372f; outline-offset: 4px; }
+    #menu { scroll-margin-top: 1.5rem; }
+    .section-note { margin-bottom: 1.4rem; }
+    .drink-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.2rem; }
+    .drink-card { border: 2px solid #49372f; border-radius: 22px; overflow: hidden; background: #fffaf0; box-shadow: 4px 4px 0 #49372f; transition: transform .2s, box-shadow .2s; }
+    .drink-card:hover { transform: translateY(-5px) rotate(-1deg); box-shadow: 6px 9px 0 #49372f; }
+    .drink-art { height: 165px; display: grid; place-items: center; background: var(--tea); background-image: radial-gradient(#ffffff55 2px, transparent 2px); background-size: 18px 18px; padding-top: 15px; }
+    .cup { width: 76px; height: 105px; position: relative; border: 3px solid #49372f; border-radius: 8px 8px 25px 25px; background: linear-gradient(#fffc 0 20%, transparent 20%), var(--tea); transform: rotate(-8deg); box-shadow: inset 8px 0 #ffffff55, 6px 7px 0 #49372f22; }
+    .cup::before { content: ""; position: absolute; width: 9px; height: 30px; background: #fffaf0; border: 3px solid #49372f; top: -33px; left: 43px; }
+    .cup::after { content: ""; position: absolute; height: 8px; background: #fffaf0; border: 3px solid #49372f; border-radius: 6px; top: -5px; left: -7px; right: -7px; }
+    .face { display: block; text-align: center; padding-top: 29px; font-size: 20px; }
+    .pearls { display: block; text-align: center; font-size: 14px; line-height: 1; margin-top: 8px; }
+    .drink-info { padding: 1rem; }
+    h3 { margin: 0 0 .75rem; font-size: 1rem; line-height: 1.35; min-height: 2.7em; }
+    .price { display: inline-block; padding: .2rem .7rem; border-radius: 999px; background: #f3df8e; font-weight: 900; }
+    .toppings { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1rem 0 1.5rem; }
+    .topping { border: 2px solid #49372f; border-radius: 18px; padding: .8rem 1rem; background: #e9dff3; }
+    .topping:nth-child(even) { background: #dfeacb; }
+    .topping strong { margin-left: .65rem; white-space: nowrap; }
+    .customize, .shop-info { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .customize { padding: 1.2rem; border-radius: 20px; background: #f6e7be; }
+    .customize p { margin: 0; }
+    .shop-info { margin-top: 2rem; }
+    .shop-info section { padding: 1.4rem; background: #edf0df; border-radius: 22px; overflow-wrap: anywhere; }
+    .shop-info h2 { margin-top: 0; }
+    .shop-info .deal { background: #f4dbdf; }
+    footer { text-align: center; padding-top: 2rem; font-size: .85rem; color: #36543b; }
+    @media (max-width: 540px) {
+      main { padding: 1.1rem; }
+      .hero { padding: 1.5rem .8rem; }
+      .drink-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+      .drink-art { height: 145px; }
+      .drink-info { padding: .7rem; }
+      h3 { font-size: .9rem; min-height: 4.05em; }
+      .customize, .shop-info { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 350px) { .drink-grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { .drink-card { transition: none; } .drink-card:hover { transform: none; } }
+    .part-nav { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.5rem 0 2rem; }
+    .part-nav a { padding: .7rem 1rem; border: 2px solid #49372f; border-radius: 999px; color: #49372f; background: #fffaf0; text-decoration: none; box-shadow: 2px 2px 0 #49372f; }
+    .part-nav a:hover { background: #f3df8e; }
+    .part-nav a:focus-visible { outline: 3px solid #36543b; outline-offset: 4px; }
+    .page-part { padding: clamp(1rem, 3vw, 2rem); margin-top: 2rem; border: 2px solid #49372f; border-radius: 26px; box-shadow: 5px 5px 0 #49372f; scroll-margin-top: 1.5rem; }
+    .tea-part { background: #fcf0da; }
+    .jelly-part { background: #efe2f6; }
+    .details-part { background: #e3eddf; }
+    .part-label { display: inline-block; padding: .3rem .7rem; border-radius: 999px; background: #49372f; color: #fffaf0; font-size: .75rem; letter-spacing: .12em; }
+    .page-part > h2 { margin-top: .8rem; font-size: clamp(1.4rem, 3vw, 1.9rem); }
+    .jelly-part .toppings { margin-bottom: 0; }
+    .details-part .customize { margin-top: 1.3rem; }
+    .details-part .shop-info section { background: #fffaf0; }
+    .details-part .shop-info .deal { background: #f4dbdf; }
+    @media (max-width: 540px) {
+      .page-part { padding: .8rem; }
+      .drink-grid { grid-template-columns: 1fr; }
+      .part-nav a { flex: 1 1 100%; text-align: center; }
+    }
+.book { perspective: 1800px; margin-top: 2rem; }
+.book .page-part { margin-top: 0; min-height: 360px; transform-origin: left center; backface-visibility: hidden; background-image: linear-gradient(90deg,#49372f18,transparent 28px); }
+.book .page-part[hidden] { display:none; }
+.book-status { text-align:center; margin:1.2rem auto 0; }
+.part-nav a[aria-current="page"] { background:#f3df8e; }
+.boba-arrow { position:fixed; top:50%; z-index:10; width:46px; height:64px; padding:0; border:3px solid #49372f; border-radius:7px 7px 17px 17px; background:linear-gradient(#fffaf0 0 16%,#d6ac80 16%); color:#49372f; box-shadow:3px 4px 0 #49372f33; cursor:pointer; transform:translateY(-50%) rotate(-5deg); font:900 28px Arial,sans-serif; }
+.boba-arrow::before { content:""; position:absolute; width:7px; height:19px; top:-24px; left:24px; border:2px solid #49372f; background:#a9c795; border-radius:3px 3px 0 0; }
+.boba-arrow::after { content:"● ● ●"; position:absolute; bottom:4px; left:0; right:0; font-size:9px; }
+.boba-arrow.previous { left:10px; }
+.boba-arrow.next { right:10px; transform:translateY(-50%) rotate(5deg); }
+.boba-arrow:hover:not(:disabled) { background:#f3df8e; }
+.boba-arrow:disabled { opacity:.35; cursor:default; }
+.boba-arrow:focus-visible { outline:3px solid #36543b; outline-offset:5px; }
+body.book-ready { padding-left:70px; padding-right:70px; }
+@media(max-width:540px) {
+ body.book-ready { padding-left:46px; padding-right:46px; }
+ .boba-arrow { width:34px; height:52px; font-size:24px; }
+ .boba-arrow.previous { left:4px; } .boba-arrow.next { right:4px; }
+ .boba-arrow::before { left:15px; } .boba-arrow::after { font-size:7px; }
+ main { padding:.6rem; } .hero h1 { font-size:1.8rem; overflow-wrap:anywhere; }
+ .topping { overflow-wrap:anywhere; padding:.6rem; }
+ .topping strong { display:block; margin-left:0; }
+ .shop-info section { padding:.8rem; }
+}
+    .turn-stage { position:fixed; inset:0; z-index:100; display:grid; place-items:center; overflow:hidden; background:radial-gradient(ellipse at center,#f9edd9,#d3b59a); perspective:1800px; pointer-events:auto; }
+    .turn-stage[hidden] { display:none; }
+    .storybook { width:min(78vw,850px); height:min(62vh,540px); position:relative; transform-style:preserve-3d; transform:rotateX(12deg); }
+    .book-cover { position:absolute; inset:-12px -14px -30px; border:4px solid #49372f; border-radius:15px 22px 22px 15px; background:#93af84; box-shadow:0 12px 0 #577451,0 16px 0 #49372f,0 45px 50px #49372f55; }
+    .paper-stack { position:absolute; inset:8px 0 -19px; border:3px solid #806b54; border-radius:8px; background:repeating-linear-gradient(to bottom,#fff5df 0 4px,#ccb99b 4px 6px); }
+    .book-spread { position:absolute; inset:0; display:flex; border-radius:8px; box-shadow:0 3px 8px #49372f44; }
+    .paper-half { width:50%; height:100%; background:#fff8e7; position:relative; overflow:hidden; border-radius:8px; }
+    .paper-half::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(90deg,#49372f22,transparent 14%,transparent 90%,#49372f18); }
+    .book-spine { position:absolute; top:0; bottom:0; left:50%; width:5px; background:#796247; box-shadow:0 0 18px 8px #49372f22; z-index:3; }
+    .turn-leaf { position:absolute; left:50%; top:0; width:50%; height:100%; transform-origin:left center; transform-style:preserve-3d; z-index:4; }
+    .leaf-face { position:absolute; inset:0; width:100%; backface-visibility:hidden; }
+    .leaf-back { transform:rotateY(180deg); background:#f3e5ca; }
+    .mini-page { position:absolute; top:12px; left:12px; width:560px; transform-origin:top left; pointer-events:none; }
+    .mini-page .page-part { margin:0; min-height:800px; border:0; border-radius:0; box-shadow:none; }
+    .cartoon-hand { position:absolute; width:clamp(95px,18vw,190px); height:auto; z-index:6; filter:drop-shadow(3px 8px 3px #49372f33); }
+    .holding-hand { left:-9%; bottom:-23%; transform:rotate(18deg); }
+    .flipping-hand { right:-8%; bottom:-24%; transform:rotate(-18deg); }
+    .turn-caption { position:absolute; bottom:4%; left:0; right:0; text-align:center; color:#49372f; font-size:clamp(.85rem,2vw,1.1rem); }
+    @media(max-width:540px) { .storybook { width:78vw; height:48vh; } .holding-hand,.flipping-hand { bottom:-15%; } }
+    .turn-stage {
+      background-color: #bf8b5e;
+      background-image: repeating-linear-gradient(0deg, transparent 0 118px, #70482b55 119px 121px, #f9d4a755 122px 124px),
+        repeating-linear-gradient(3deg, transparent 0 13px, #744b2920 14px 16px, transparent 17px 31px),
+        linear-gradient(110deg, #dfb587, #bf8b5e 55%, #d3a170);
+    }
+    .turn-stage::before { content:""; position:absolute; inset:0; pointer-events:none; box-shadow:inset 0 0 110px #51351e55; }
+    .storybook { will-change:transform; }
+    .book-spread, .turn-leaf { transform-style:preserve-3d; }
+    .leaf-front { transform:translateZ(1px); }
+    .leaf-back { transform:rotateY(180deg) translateZ(1px); }
+    .mini-page .page-part { backface-visibility:visible; }
+    .turn-stage .turn-caption { background:#fff4dcdd; border:2px solid #795339; border-radius:999px; padding:.5rem 1rem; width:max-content; max-width:80%; margin:auto; }
+    .home-hero { padding:clamp(2rem,6vw,4rem) 1.25rem; margin-bottom:2rem; text-align:center; background:#f6dce1; border:2px solid #49372f; border-radius:24px; }
+    .home-hero h1 { max-width:18ch; margin:0 auto 1rem; font-size:clamp(2rem,5vw,3.5rem); line-height:1.1; color:#36543b; }
+    .home-hero p { max-width:36rem; margin:0 auto 1.25rem; }
+    .home-hero .menu-link { margin:0; }
+.hero-photo { display:block; width:100%; max-width:48rem; height:auto; margin:1.5rem auto; border-radius:18px; }
+    .topping-cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:1.25rem; }
+    .topping-card { display:flex; flex-direction:column; padding:1.25rem; background:#fffaf0; border:2px solid #49372f; border-radius:18px; }
+    .topping-card h3 { min-height:0; margin:0 0 .65rem; color:#36543b; font-size:1.1rem; }
+    .topping-card p { margin:0 0 1rem; font-size:.95rem; }
+    .topping-card .price { align-self:flex-start; margin-top:auto; }
+    .options-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:1rem; }
+    .option-block { padding:1rem; border-radius:14px; background:#fffaf0; }
+    .option-block h3 { min-height:0; margin:0 0 .75rem; }
+    .option-list { margin:0; padding-left:1.25rem; }
+    .option-list li { margin-bottom:.4rem; }
+    .option-list li:last-child { margin-bottom:0; }
+    .topping-card { min-width:0; overflow-wrap:anywhere; }
+    @media(max-width:950px) { .topping-cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:600px) {
+      .options-row, .topping-cards { grid-template-columns:1fr; }
+    }
+    /* A seated reader, seen from above, with the room visible around the book. */
+    .reader-room { position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+    .reading-rug { position:absolute; width:min(88vw,1050px); height:65vh; left:50%; top:39%; transform:translateX(-50%); border:5px solid #827955; border-radius:48%; background:repeating-linear-gradient(90deg,#cbd0a5 0 16px,#bec699 16px 20px); box-shadow:0 8px 20px #49372f22; }
+    .reader-chair { position:absolute; width:320px; height:270px; left:50%; top:63%; transform:translateX(-50%); border:5px solid #49372f; border-radius:45%; background:#b67d69; box-shadow:0 10px 0 #795340; }
+    .reader-body { position:absolute; width:330px; height:330px; left:50%; top:60%; transform:translateX(-50%); }
+    .reader-shirt { position:absolute; top:0; left:15%; width:70%; height:145px; border:4px solid #49372f; border-radius:40% 40% 25% 25%; background:#bdabe0; box-shadow:inset 0 -15px #a793ce; }
+    .reader-lap { position:absolute; top:95px; left:10%; width:80%; height:145px; border:4px solid #49372f; border-radius:35% 35% 20% 20%; background:#7d9cb5; }
+    .reader-leg { position:absolute; top:50px; width:42%; height:155px; border:4px solid #49372f; border-radius:25px 25px 35px 35px; background:#8cabc1; box-shadow:inset -10px 0 #6e8ca5; }
+    .leg-left { left:0; transform:rotate(10deg); } .leg-right { right:0; transform:rotate(-10deg); }
+    .reader-shoe { position:absolute; bottom:-30px; left:-5%; width:110%; height:65px; background:#fff3d9; border:4px solid #49372f; border-radius:45% 45% 25% 25%; box-shadow:inset 0 -10px #d5c5a7; }
+    .reader-shoe::after { content:""; position:absolute; left:25%; top:16px; width:50%; height:5px; border-top:3px solid #998976; border-bottom:3px solid #998976; }
+    .reading-table { position:absolute; top:-9%; left:50%; width:min(94vw,1100px); height:65%; transform:translateX(-50%); border:5px solid #68462f; border-radius:0 0 55px 55px; background:repeating-linear-gradient(4deg,#deb580 0 24px,#d5a971 25px 28px,#deb580 29px 48px); box-shadow:0 15px 0 #a17448,0 25px 25px #49372f44; }
+    .turn-stage { background:repeating-linear-gradient(90deg,transparent 0 130px,#92745966 131px 134px),repeating-linear-gradient(0deg,#c4aa8d 0 85px,#b49a7d 86px 89px,#c4aa8d 90px 175px); }
+    .storybook { width:min(65vw,720px); height:min(43vh,390px); align-self:start; margin-top:9vh; z-index:2; }
+    .holding-hand { bottom:-30%; left:-7%; }
+    .flipping-hand { bottom:-30%; right:-7%; }
+    .turn-caption { z-index:8; bottom:2%; }
+    @media(max-width:600px) {
+      .storybook { width:76vw; height:37vh; margin-top:12vh; }
+      .reader-body { top:58%; transform:translateX(-50%) scale(.75); transform-origin:top center; }
+      .reader-chair { top:61%; width:240px; height:230px; }
+      .reading-table { height:62%; }
+      .cartoon-hand { width:110px; }
+    }
+    @media(max-height:600px) {
+      .reader-body { top:52%; transform:translateX(-50%) scale(.6); transform-origin:top center; }
+      .reader-chair { top:58%; height:160px; width:220px; }
+    }
+    .drink-card { display:flex; flex-direction:column; }
+    .drink-art { position:relative; overflow:hidden; height:190px; padding-top:28px; }
+    .flavor-icon { position:absolute; font-size:38px; right:12px; top:18px; transform:rotate(12deg); }
+    .flavor-tag { position:absolute; bottom:10px; left:8px; right:8px; text-align:center; font-size:.62rem; letter-spacing:.09em; color:#49372f; }
+    .drink-info { display:flex; flex-direction:column; flex:1; }
+    .drink-description { font-size:.85rem; line-height:1.45; margin:0 0 1rem; }
+    .drink-info .price { margin-top:auto; align-self:flex-start; }
+    .flavor-brown-sugar .cup { background:repeating-linear-gradient(100deg,transparent 0 14px,#94532eaa 15px 21px,transparent 22px 28px),linear-gradient(#fff1d9,#d3a06b); }
+    .flavor-taro .cup { background:radial-gradient(#8564a4 1px,transparent 2px) 0 0/10px 12px,linear-gradient(#f7edff 20%,#c6a3df 20%); }
+    .flavor-taro .pearls { color:#76528b; font-size:16px; }
+    .flavor-matcha .cup { background:linear-gradient(#e9eed8 0 20%,#6e9b58 22% 55%,#c9dab0 58% 72%,#fff2d9 75%); }
+    .flavor-thai .cup { background:linear-gradient(#fff0cf 0 26%,#f3bf77 30%,#db7e30 65%); }
+    .flavor-thai .pearls { color:#fff2d9; }
+    .flavor-mango .cup { background:linear-gradient(#fff2bd 0 22%,#f8ce56 25% 60%,#ed9e2c); }
+    .flavor-mango .pearls { color:#b77517; font-size:19px; }
+    .flavor-strawberry .cup { background:radial-gradient(#a8414e 1px,transparent 2px) 0 0/13px 15px,linear-gradient(#ffe8d7 20%,#ef9aab 23%,#ce5b73); }
+    .flavor-strawberry .pearls { color:#9a304b; }
+    .flavor-lemon .cup { background:linear-gradient(#fcf8d4 20%,#e9df7d 23%,#b3bf62); }
+    .flavor-lemon .pearls { color:#fff6b5; font-size:20px; text-shadow:1px 1px #a68b31; }
+    .flavor-wintermelon .cup { background:linear-gradient(#f6edcc 20%,#d3bc85 23%,#ac915b); }
+    .flavor-wintermelon .pearls { color:#fff4d8; }
+    .flavor-oolong .cup { background:linear-gradient(#f7eddd 20%,#d8b28c 23%,#a87b55); }
+    .flavor-oolong .pearls { color:#76513c; }
+    @media(prefers-reduced-motion:no-preference) {
+      .drink-card:hover .cup { transform:rotate(4deg) translateY(-3px); }
+      .drink-card .cup { transition:transform .25s ease; }
+    }
+    .site-footer { max-width:70rem; margin:2rem auto 0; padding:2rem clamp(1rem,4vw,3rem); box-sizing:border-box; border-top:4px solid #36543b; border-radius:0 0 20px 20px; background:#fff8e9; color:#49372f; text-align:left; }
+    .footer-details { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem; }
+    .site-footer h2 { margin:0 0 .75rem; font-size:1.05rem; }
+    .site-footer p { font-size:.9rem; overflow-wrap:anywhere; }
+    .site-footer a { color:#36543b; text-underline-offset:3px; }
+    .site-footer a:focus-visible { outline:2px solid #36543b; outline-offset:4px; }
+    .site-footer .footer-copyright { max-width:none; margin:1.5rem 0 0; padding-top:1rem; border-top:1px solid #d9c8af; font-size:.8rem; text-align:center; }
+    @media(max-width:750px) { .footer-details { grid-template-columns:1fr; } }
+    .site-header { max-width:70rem; margin:0 auto 1rem; padding:1rem 1.25rem; box-sizing:border-box; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; background:#fff8e9; border:2px solid #49372f; border-radius:18px; }
+    .shop-name { color:#36543b; font-size:1.25rem; font-weight:900; text-decoration:none; }
+    .site-header nav { display:flex; flex-wrap:wrap; gap:.5rem 1rem; }
+    .site-header nav a { color:#49372f; padding:.4rem 0; text-underline-offset:4px; }
+    .site-header a:hover { color:#6d477e; }
+    .site-header a:focus-visible { outline:3px solid #36543b; outline-offset:4px; border-radius:3px; }
+    #home, #contact { scroll-margin-top:1rem; }
+    @media(max-width:600px) { .site-header { flex-direction:column; align-items:flex-start; } }
+    .mini-page { top:8px; width:800px; background:#f7ecdb; }
+    .mini-page main { margin:10px 0; padding:18px; max-width:none; box-shadow:none; }
+    .mini-page .site-header { margin:0; padding:12px 18px; flex-direction:row; }
+    .mini-page .home-hero { padding:20px; margin-bottom:18px; }
+    .mini-page .home-hero h1 { font-size:32px; }
+    .mini-page .hero-photo { width:320px; margin:12px auto; }
+    .mini-page .page-part { min-height:0; padding:18px; }
+    .mini-page .drink-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .mini-page .topping-cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .mini-page .options-row, .mini-page .shop-info { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .mini-page .site-footer { margin:12px 0 0; padding:18px; }
+    .mini-page .footer-details { grid-template-columns:repeat(3,minmax(0,1fr)); }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="shop-name" href="#home">Pearl Street Boba</a>
+  <nav aria-label="Main navigation">
+    <a href="#menu">Drinks</a>
+    <a href="#jelly">Jelly &amp; toppings</a>
+    <a href="#contact">Contact &amp; hours</a>
+  </nav>
+</header>
+<main>
+  <header class="home-hero" id="home">
+  <h1>Small pearls.<br>Big happy energy.</h1>
+  <img class="hero-photo" src="boba-hero-photo.png" width="1536" height="1024" alt="Brown sugar, taro, and matcha boba drinks with a bowl of jelly on a cafe table." fetchpriority="high">
+  <p>Discover milk tea, fruity favorites, and chewy toppings at Pearl Street Boba.</p>
+  <a class="menu-link" href="#menu">Explore the menu</a>
+</header>
+
+  <section id="menu" class="page-part tea-part" aria-labelledby="tea-title"><span class="part-label">PART 01</span><h2 id="tea-title">Milk tea &amp; more 🧋</h2>
+  <p class="section-note">Ten tasty reasons to take a tea break.</p>
+  <div class="drink-grid"><article class="drink-card flavor-classic" style="--tea:#e9c49b"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">🧋</span><span class="flavor-tag">THE CLASSIC</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">● ● ●</span></div></div><div class="drink-info"><h3>Classic Milk Tea with Boba</h3><p class="drink-description">Creamy milk tea meets soft, chewy boba.</p><span class="price">$5.50</span></div></article><article class="drink-card flavor-brown-sugar" style="--tea:#bc865e"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">🍯</span><span class="flavor-tag">CARAMEL NOTES</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">● ● ●</span></div></div><div class="drink-info"><h3>Brown Sugar Milk Tea</h3><p class="drink-description">Rich brown sugar flavor in a creamy cup.</p><span class="price">$6.00</span></div></article><article class="drink-card flavor-taro" style="--tea:#c9afe7"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">💜</span><span class="flavor-tag">TARO TIME</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">✦ ✦ ✦</span></div></div><div class="drink-info"><h3>Taro Milk Tea</h3><p class="drink-description">A mellow, creamy purple pick-me-up.</p><span class="price">$6.00</span></div></article><article class="drink-card flavor-matcha" style="--tea:#b6cf98"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">🍵</span><span class="flavor-tag">GREEN GOODNESS</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">● ● ●</span></div></div><div class="drink-info"><h3>Matcha Latte with Boba</h3><p class="drink-description">Earthy matcha, smooth milk, and chewy boba.</p><span class="price">$6.25</span></div></article><article class="drink-card flavor-thai" style="--tea:#efb476"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">🧡</span><span class="flavor-tag">BOLD & CREAMY</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">◇ ◇ ◇</span></div></div><div class="drink-info"><h3>Thai Tea</h3><p class="drink-description">A bold tea break with a creamy finish.</p><span class="price">$5.75</span></div></article><article class="drink-card flavor-mango" style="--tea:#f4d579"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">🥭</span><span class="flavor-tag">TROPICAL SIP</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">◆ ◆ ◆</span></div></div><div class="drink-info"><h3>Mango Green Tea</h3><p class="drink-description">Sunny mango flavor meets refreshing green tea.</p><span class="price">$5.50</span></div></article><article class="drink-card flavor-strawberry" style="--tea:#edb1bf"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">🍓</span><span class="flavor-tag">BERRY HAPPY</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">♥ ♥ ♥</span></div></div><div class="drink-info"><h3>Strawberry Fruit Tea</h3><p class="drink-description">A bright, fruity sip for strawberry fans.</p><span class="price">$5.50</span></div></article><article class="drink-card flavor-lemon" style="--tea:#e7dc95"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">🍋</span><span class="flavor-tag">SWEET & ZESTY</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">◉ ◉ ◉</span></div></div><div class="drink-info"><h3>Honey Lemon Green Tea</h3><p class="drink-description">Honey and lemon brighten a green tea break.</p><span class="price">$5.25</span></div></article><article class="drink-card flavor-wintermelon" style="--tea:#cadbac"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">🍈</span><span class="flavor-tag">MELLOW MOMENT</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">◇ ◇ ◇</span></div></div><div class="drink-info"><h3>Wintermelon Tea</h3><p class="drink-description">A light, mellow tea for an easy afternoon.</p><span class="price">$5.00</span></div></article><article class="drink-card flavor-oolong" style="--tea:#d5b49b"><div class="drink-art" aria-hidden="true"><span class="flavor-icon">🍃</span><span class="flavor-tag">TEA-LOVER PICK</span><div class="cup"><span class="face">• ◡ •</span><span class="pearls">≋ ≋ ≋</span></div></div><div class="drink-info"><h3>Oolong Milk Tea</h3><p class="drink-description">Smooth milk tea with a rich oolong character.</p><span class="price">$5.75</span></div></article></div>
+
+  </section><section id="jelly" class="page-part jelly-part" aria-labelledby="jelly-title"><span class="part-label">PART 02</span><h2 id="jelly-title">Jelly &amp; toppings ✨</h2><p>Top off your happy cup.</p>
+  <div class="topping-cards">
+  <article class="topping-card">
+    <h3>Classic boba pearls</h3>
+    <p>A chewy classic to finish your favorite tea.</p>
+    <span class="price">+$0.75</span>
+  </article>
+  <article class="topping-card">
+    <h3>Brown sugar pearls</h3>
+    <p>A sweet brown sugar twist for your next sip.</p>
+    <span class="price">+$1.00</span>
+  </article>
+  <article class="topping-card">
+    <h3>Lychee jelly</h3>
+    <p>A fruity little extra with a playful jelly texture.</p>
+    <span class="price">+$0.75</span>
+  </article>
+  <article class="topping-card">
+    <h3>Aloe jelly</h3>
+    <p>A refreshing jelly topping to mix things up.</p>
+    <span class="price">+$0.75</span>
+  </article>
+  <article class="topping-card">
+    <h3>Pudding</h3>
+    <p>A soft, creamy finish for a cozy cup.</p>
+    <span class="price">+$0.75</span>
+  </article>
+</div>
+</section><section id="details" class="page-part details-part" aria-labelledby="details-title"><span class="part-label">PART 03</span><h2 id="details-title">Your cup, your way &amp; say hello 👋</h2><div class="customize options-row">
+  <div class="option-block">
+    <h3>🍯 Your sweet spot</h3>
+    <ul class="option-list" aria-label="Sweetness options">
+      <li>0% sweetness</li>
+      <li>30% sweetness</li>
+      <li>50% sweetness</li>
+      <li>70% sweetness</li>
+      <li>100% sweetness</li>
+    </ul>
+  </div>
+  <div class="option-block">
+    <h3>🧊 Keep it cool</h3>
+    <ul class="option-list" aria-label="Ice options">
+      <li>Extra ice</li>
+      <li>Regular ice</li>
+      <li>Less ice</li>
+    </ul>
+  </div>
+</div><div class="shop-info"><section>
+
+  <h2>Tea time 🕒</h2>
+  <p>Mon-Wed: 11:00 AM - 8:00 PM</p>
+  <p>Thu-Fri: 11:00 AM - 9:00 PM</p>
+  <p>Sat: 12:00 PM - 9:00 PM</p>
+  <p>Sun: 12:00 PM - 7:00 PM</p>
+
+  </section><section><h2>Find our little corner 📍</h2>
+  <p>418 Pearl Street</p>
+  <p>Across from the campus bookstore</p>
+  <p>Look for the green awning</p>
+
+  </section><section class="deal"><h2>Study. Sip. Save. 🎒</h2>
+  <p>Student discount on classic milk tea on weekday afternoons</p>
+
+  </section><section><h2>Say hello 👋</h2>
+  <p>Email: kai@pearlstreetboba.example</p>
+  <p>Phone: (555) 014-2288</p>
+</section></div></section></main>
+<footer class="site-footer" id="contact">
+  <div class="footer-details">
+    <div>
+      <h2>Pearl Street Boba</h2>
+      <p>Good tea. Good company.</p>
+      <p>418 Pearl Street<br>Across from the campus bookstore</p>
+    </div>
+    <div>
+      <h2>Say hello</h2>
+      <p><a href="mailto:kai@pearlstreetboba.example">kai@pearlstreetboba.example</a></p>
+      <p><a href="tel:+15550142288">(555) 014-2288</a></p>
+    </div>
+    <div>
+      <h2>Opening hours</h2>
+      <p>Mon–Wed: 11 AM–8 PM<br>Thu–Fri: 11 AM–9 PM<br>Sat: 12 PM–9 PM<br>Sun: 12 PM–7 PM</p>
+    </div>
+  </div>
+  <p class="footer-copyright">&copy; 2026 Pearl Street Boba.</p>
+</footer><script>
+(() => {
+ const pages = [...document.querySelectorAll('.page-part')];
+ const links = [...document.querySelectorAll('.part-nav a')];
+ const book = document.createElement('div');
+ book.className = 'book';
+ pages[0].before(book);
+ pages.forEach(page => book.append(page));
+ const status = document.createElement('p');
+ status.className = 'book-status';
+ status.setAttribute('role','status');
+ book.after(status);
+ function arrow(direction,label,symbol) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'boba-arrow ' + direction;
+  button.setAttribute('aria-label',label);
+  button.title = label;
+  button.textContent = symbol;
+  document.body.append(button);
+  return button;
+ }
+ const previous = arrow('previous','Previous page','‹');
+ const next = arrow('next','Next page','›');
+ let current = Math.max(0,pages.findIndex(p => '#' + p.id === location.hash));
+ let busy = false;
+ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+ function render() {
+  pages.forEach((p,i) => p.hidden = i !== current);
+  links.forEach((a,i) => i === current ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
+  previous.disabled = busy || current === 0;
+  next.disabled = busy || current === pages.length - 1;
+  status.textContent = 'Page ' + (current + 1) + ' of 3 · ' + ['Milk tea','Jelly & toppings','Details & contact'][current];
+ }
+ const stage = document.createElement('div');
+ stage.className = 'turn-stage';
+ stage.hidden = true;
+ stage.setAttribute('aria-hidden','true');
+ const hand = '<svg class="cartoon-hand HANDCLASS" viewBox="0 0 180 210" xmlns="http://www.w3.org/2000/svg"><path d="M57 203L52 150C27 133 16 109 24 99Q34 90 48 108L56 115L42 43Q39 28 50 25Q63 22 67 38L80 89L76 22Q76 8 88 9Q101 9 101 25L104 85L112 32Q114 19 126 23Q137 26 134 41L126 96L139 61Q145 48 155 54Q164 59 158 73L142 132Q136 157 129 169L138 203Z" fill="#efbe92" stroke="#49372f" stroke-width="5" stroke-linejoin="round"/><path d="M58 116Q83 109 94 139M106 106L115 121M124 112L130 122" fill="none" stroke="#b57e59" stroke-width="4" stroke-linecap="round"/><path d="M52 177L133 174L142 207L56 207Z" fill="#bdabe0" stroke="#49372f" stroke-width="5"/></svg>';
+ stage.innerHTML = '<div class="storybook"><div class="book-cover"></div><div class="paper-stack"></div><div class="book-spread"><div class="paper-half left-paper"></div><div class="paper-half right-paper"></div></div><div class="book-spine"></div><div class="turn-leaf"><div class="paper-half leaf-face leaf-front"></div><div class="paper-half leaf-face leaf-back"></div></div>' + hand.replace('HANDCLASS','holding-hand') + hand.replace('HANDCLASS','flipping-hand') + '</div><div class="turn-caption">A little turn. A new favorite. 🧋</div>';
+ stage.insertAdjacentHTML('afterbegin', '<div class="reader-room"><div class="reading-rug"></div><div class="reader-chair"></div><div class="reader-body"><div class="reader-shirt"></div><div class="reader-lap"><div class="reader-leg leg-left"><span class="reader-shoe"></span></div><div class="reader-leg leg-right"><span class="reader-shoe"></span></div></div></div><div class="reading-table"></div></div>');
+ document.body.append(stage);
+ function miniature(target, page) {
+  target.replaceChildren();
+  const wrap = document.createElement('div');
+  wrap.className = 'mini-page';
+  wrap.inert = true;
+  const header = document.querySelector('.site-header').cloneNode(true);
+  const content = document.querySelector('main').cloneNode(true);
+  const footer = document.querySelector('.site-footer').cloneNode(true);
+  const selectedPage = page.cloneNode(true);
+  selectedPage.hidden = false;
+  content.querySelector('.book').replaceWith(selectedPage);
+  content.querySelector('.book-status')?.remove();
+  wrap.append(header, content, footer);
+  wrap.querySelectorAll('[id]').forEach(el => el.removeAttribute('id'));
+  wrap.querySelectorAll('img').forEach(img => { img.loading = 'eager'; });
+  target.append(wrap);
+  const fit = () => {
+   const availableWidth = Math.max(1, target.clientWidth - 16);
+   const availableHeight = Math.max(1, target.clientHeight - 16);
+   const scale = Math.min(availableWidth / wrap.offsetWidth, availableHeight / wrap.scrollHeight);
+   wrap.style.transform = 'scale(' + scale + ')';
+   wrap.style.left = ((target.clientWidth - wrap.offsetWidth * scale) / 2) + 'px';
+  };
+  fit();
+  wrap.querySelectorAll('img').forEach(img => {
+   if (!img.complete) img.addEventListener('load', fit, { once: true });
+  });
+ }
+ async function bookTurn(index) {
+  const main = document.querySelector('main');
+  const scene = stage.querySelector('.storybook');
+  const leaf = stage.querySelector('.turn-leaf');
+  const movingHand = stage.querySelector('.flipping-hand');
+  const forward = index > current;
+  const animations = [];
+  const play = (el,frames,options) => {
+   const animation = el.animate(frames,{fill:'both',...options});
+   animations.push(animation);
+   return animation.finished;
+  };
+  try {
+   // Keep the actual page fully visible beneath the book throughout the zoom.
+   stage.hidden = false;
+   miniature(stage.querySelector('.left-paper'),forward ? pages[current] : pages[index]);
+   miniature(stage.querySelector('.right-paper'),forward ? pages[index] : pages[current]);
+   miniature(stage.querySelector('.leaf-front'),forward ? pages[current] : pages[index]);
+   miniature(stage.querySelector('.leaf-back'),forward ? pages[index] : pages[current]);
+   const start = forward ? 0 : -180;
+   const finish = forward ? -180 : 0;
+   leaf.style.transform = 'rotateY(' + start + 'deg)';
+   await Promise.all([
+    play(stage,[{opacity:0},{opacity:1,offset:.35},{opacity:1}],{duration:800}),
+    play(scene,[{transform:'translateX(' + (forward ? '-22' : '22') + '%) scale(2.4) rotateX(0deg)'},{transform:'translateX(0) scale(1) rotateX(12deg)'}],{duration:800,easing:'cubic-bezier(.22,1,.36,1)'})
+   ]);
+   const travel = scene.clientWidth * .65;
+   await Promise.all([
+    play(leaf,[{transform:'rotateY(' + start + 'deg)'},{transform:'rotateY(' + (start + finish)/2 + 'deg) rotateZ(-3deg)',offset:.5},{transform:'rotateY(' + finish + 'deg)'}],{duration:1150,easing:'cubic-bezier(.45,0,.2,1)'}),
+    play(movingHand,[{transform:'translateX(' + (forward ? 0 : -travel) + 'px) rotate(-18deg)'},{transform:'translate(' + (-travel/2) + 'px,-60px) rotate(-35deg)',offset:.5},{transform:'translateX(' + (forward ? -travel : 0) + 'px) rotate(-12deg)'}],{duration:1150,easing:'cubic-bezier(.45,0,.2,1)'})
+   ]);
+   current = index;
+   render();
+   book.scrollIntoView({block:'start',behavior:'instant'});
+   await Promise.all([
+    play(scene,[{transform:'translateX(0) scale(1) rotateX(12deg)'},{transform:'translateX(' + (forward ? '-22' : '22') + '%) scale(2.4) rotateX(0deg)'}],{duration:900,easing:'cubic-bezier(.65,0,.35,1)'}),
+    play(stage,[{opacity:1},{opacity:1,offset:.65},{opacity:0}],{duration:900,easing:'ease-in-out'})
+   ]);
+  } finally {
+   stage.hidden = true;
+   animations.forEach(animation => animation.cancel());
+  }
+ }
+ async function turn(index,updateHash = true) {
+  if (busy || index < 0 || index >= pages.length || index === current) return;
+  busy = true;
+  render();
+  try {
+   if (!reduced.matches && document.body.animate) await bookTurn(index);
+   else { current = index; render(); book.scrollIntoView({block:'start',behavior:'instant'}); }
+   if (updateHash) history.replaceState(null,'','#' + pages[current].id);
+   const heading = pages[current].querySelector('h2');
+   heading.tabIndex = -1;
+   heading.focus({preventScroll:true});
+  } finally { busy = false; render(); }
+ }
+ previous.addEventListener('click',() => turn(current - 1));
+ next.addEventListener('click',() => turn(current + 1));
+ document.querySelectorAll('.part-nav a, .menu-link').forEach(a => a.addEventListener('click',event => {
+  const index = pages.findIndex(p => '#' + p.id === a.getAttribute('href'));
+  if (index < 0) return;
+  event.preventDefault();
+  if (index === current) book.scrollIntoView({block:'start'});
+  else turn(index);
+ }));
+ document.addEventListener('keydown',event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.target.closest('input,textarea,select,[contenteditable]')) return;
+  if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+   event.preventDefault();
+   turn(current + (event.key === 'ArrowRight' ? 1 : -1));
+  }
+ });
+ window.addEventListener('hashchange',() => {
+  const index = pages.findIndex(p => '#' + p.id === location.hash);
+  if (index >= 0) turn(index,false);
+ });
+ document.body.classList.add('book-ready');
+ render();
+})();
+</script></body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
