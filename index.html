@@ -290,19 +290,6 @@ body.book-ready { padding-left:70px; padding-right:70px; }
     .mini-page .options-row, .mini-page .shop-info { grid-template-columns:repeat(2,minmax(0,1fr)); }
     .mini-page .site-footer { margin:12px 0 0; padding:18px; }
     .mini-page .footer-details { grid-template-columns:repeat(3,minmax(0,1fr)); }
-    /* Gently drift only the decorative background, not the page content. */
-    @keyframes boba-background-float {
-      0% { background-position:0 0; }
-      33% { background-position:24px -18px; }
-      66% { background-position:-12px -38px; }
-      100% { background-position:-28px -12px; }
-    }
-    @media (prefers-reduced-motion:no-preference) {
-      body { animation:boba-background-float 36s ease-in-out infinite alternate; }
-    }
-    @media (prefers-reduced-motion:reduce) {
-      body { animation:none; background-position:0 0; }
-    }
     /* Color roles: pale surfaces, deep text, purple actions, cyan badges, pink accents. */
     :root {
       --page-bg:#fff0f8;
@@ -364,6 +351,28 @@ body.book-ready { padding-left:70px; padding-right:70px; }
     .drink-description, .topping-card p, .site-footer p { font-size:1rem; }
     .price { white-space:nowrap; font-size:1rem; }
     .flavor-tag, .part-label { font-family:Arial, Helvetica, sans-serif; font-weight:700; }
+    /* Short, one-time entrance and gentle interactive feedback. */
+    @keyframes hero-enter {
+      from { opacity:0; transform:translateY(8px); }
+      to { opacity:1; transform:translateY(0); }
+    }
+    .menu-link, .boba-arrow { transition:background-color 160ms ease, box-shadow 160ms ease; }
+    .menu-link { transition:background-color 160ms ease, transform 160ms ease, box-shadow 160ms ease; }
+    .drink-card, .topping-card { transition:transform 180ms ease, box-shadow 180ms ease; }
+    .drink-card:hover { transform:none; box-shadow:4px 4px 0 var(--border); }
+    .drink-card:hover .cup { transform:rotate(-8deg); }
+    @media (prefers-reduced-motion:no-preference) {
+      .home-hero { animation:hero-enter 300ms ease-out both; }
+      .mini-page .home-hero { animation:none; }
+    }
+    @media (hover:hover) and (prefers-reduced-motion:no-preference) {
+      .menu-link:hover { transform:translateY(-1px); box-shadow:3px 5px 0 var(--border); }
+      .drink-card:hover, .topping-card:hover { transform:translateY(-3px); box-shadow:0 7px 16px var(--shadow); }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .home-hero { animation:none; }
+      .menu-link, .boba-arrow, .drink-card, .topping-card, .drink-card .cup { transition:none; }
+    }
 </style>
 </head>
 <body>
@@ -623,6 +632,7 @@ body.book-ready { padding-left:70px; padding-right:70px; }
 })();
 </script></body>
 </html>
+
 
 
 
