@@ -348,16 +348,22 @@ body.book-ready { padding-left:70px; padding-right:70px; }
     .paper-half { background:var(--surface); }
     .leaf-back { background:var(--surface-soft); }
     .turn-stage .turn-caption { background:var(--surface); color:var(--text); border-color:var(--border); }
-    /* Expressive headings; familiar, readable details and prices. */
+    /* Clear Arial Bold headings with comfortably spaced Ribeye body text. */
+    body { font-family:"Ribeye", Georgia, serif; font-weight:400; line-height:1.65; }
     h1, h2, h3, .shop-name {
-      font-family:"Ribeye", Georgia, serif;
-      font-weight:400;
+      font-family:Arial, Helvetica, sans-serif;
+      font-weight:700;
       line-height:1.25;
     }
     .home-hero h1 { line-height:1.18; }
     .drink-description, .topping-card p, .price, .option-list, .site-footer p {
-      font-family:Arial, Helvetica, sans-serif;
+      font-family:"Ribeye", Georgia, serif;
+      font-weight:400;
+      line-height:1.65;
     }
+    .drink-description, .topping-card p, .site-footer p { font-size:1rem; }
+    .price { white-space:nowrap; font-size:1rem; }
+    .flavor-tag, .part-label { font-family:Arial, Helvetica, sans-serif; font-weight:700; }
 </style>
 </head>
 <body>
@@ -617,6 +623,7 @@ body.book-ready { padding-left:70px; padding-right:70px; }
 })();
 </script></body>
 </html>
+
 
 
 
