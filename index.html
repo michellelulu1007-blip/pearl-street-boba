@@ -373,6 +373,40 @@ body.book-ready { padding-left:70px; padding-right:70px; }
       .home-hero { animation:none; }
       .menu-link, .boba-arrow, .drink-card, .topping-card, .drink-card .cup { transition:none; }
     }
+    /* Phone layout: full-width content and a dedicated bottom navigation area. */
+    @media(max-width:700px) {
+      body, body.book-ready { padding:12px 12px calc(112px + env(safe-area-inset-bottom,0px)); }
+      body.book-ready::after { content:""; position:fixed; left:0; right:0; bottom:0; height:calc(88px + env(safe-area-inset-bottom,0px)); background:var(--surface); border-top:2px solid var(--border); z-index:9; pointer-events:none; }
+      body > main { margin:16px auto; padding:12px; min-width:0; }
+      body > .site-header { padding:12px; gap:8px; }
+      .site-header nav { gap:4px 14px; }
+      .site-header nav a { display:inline-flex; align-items:center; min-height:44px; padding:0; font-size:.95rem; }
+      .shop-name { font-size:1.2rem; overflow-wrap:anywhere; }
+      main > .home-hero { padding:24px 12px; }
+      .home-hero h1 { font-size:clamp(1.8rem,7vw,2.7rem); overflow-wrap:normal; }
+      .home-hero p { font-size:1rem; }
+      .hero-photo { max-width:100%; height:auto; }
+      .menu-link { box-sizing:border-box; max-width:100%; min-height:44px; }
+      .book > .page-part { padding:12px; min-width:0; }
+      .book .drink-grid, .book .topping-cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+      .drink-card, .drink-info, .topping-card, .option-block { min-width:0; }
+      .drink-info { padding:12px; }
+      .drink-info h3 { font-size:1.05rem; min-height:0; overflow-wrap:anywhere; }
+      .drink-description { font-size:1rem; }
+      .book .options-row, .book .shop-info, .footer-details { grid-template-columns:1fr; }
+      .shop-info section, .topping-card { padding:16px; }
+      .site-footer { padding:20px 16px; }
+      .boba-arrow, .boba-arrow.next, .boba-arrow.previous { top:auto; bottom:calc(12px + env(safe-area-inset-bottom,0px)); width:48px; height:54px; transform:none; font-size:28px; }
+      .boba-arrow.previous { left:calc(50% - 74px); right:auto; }
+      .boba-arrow.next { right:calc(50% - 74px); left:auto; }
+      .boba-arrow::before { height:13px; top:-18px; left:26px; }
+      .boba-arrow::after { font-size:9px; }
+      .boba-arrow:disabled { opacity:.5; }
+    }
+    @media(max-width:440px) {
+      .book .drink-grid, .book .topping-cards { grid-template-columns:minmax(0,1fr); }
+      .book .drink-art { height:175px; }
+    }
 </style>
 </head>
 <body>
@@ -632,6 +666,7 @@ body.book-ready { padding-left:70px; padding-right:70px; }
 })();
 </script></body>
 </html>
+
 
 
 
