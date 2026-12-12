@@ -300,48 +300,51 @@ body.book-ready { padding-left:70px; padding-right:70px; }
     @media (prefers-reduced-motion:reduce) {
       body { animation:none; background-position:0 0; }
     }
-    /* Pink, purple, and electric-blue shop palette. Drink colors remain true to their flavors. */
-    :root { --ink:#3a0ca3; --primary:#7209b7; --secondary:#e9d9fb; --accent:#f72585; --surface:#fff0f8; }
-    body { color:var(--ink); background-color:var(--surface); }
-    main { background:rgba(255,250,255,.97); border-color:#e9d9fb; box-shadow:0 12px 45px #560bad20; }
-    h1,h2,h3,.home-hero h1,.shop-name,.topping-card h3 { color:var(--ink); }
-    .site-header,.site-footer { background:#f9d8ed; border-color:#560bad; color:var(--ink); }
-    .site-header nav a,.site-footer a { color:#560bad; }
-    .site-header a:hover { color:#7209b7; }
-    .site-header a:focus-visible,.site-footer a:focus-visible,.menu-link:focus-visible,.boba-arrow:focus-visible { outline-color:#3a0ca3; }
-    .home-hero { background:#e9d9fb; border-color:#560bad; }
-    .menu-link { background:#7209b7; color:#fff; }
-    .menu-link:hover { background:#560bad; }
-    .page-part,.drink-card,.topping-card { border-color:#560bad; }
-    .page-part,.drink-card { box-shadow:4px 4px 0 #560bad; }
-    .drink-card:hover { box-shadow:6px 9px 0 #560bad; }
-    .tea-part { background:#fff0f8; }
-    .jelly-part { background:#f9d8ed; }
-    .details-part { background:#e9d9fb; }
-    .part-label { background:#560bad; color:#fff; }
-    .drink-card,.topping-card,.option-block { background:#fffaff; }
-    .price { background:#4cc9f0; color:#3a0ca3; }
-    .customize { background:#f9d8ed; }
-    .details-part .shop-info section { background:#fffaff; }
-    .details-part .shop-info .deal { background:#4cc9f0; }
-    .book-status,footer { color:#560bad; }
-    .site-footer .footer-copyright { border-color:#4cc9f0; }
-    .boba-arrow { border-color:#560bad; color:#3a0ca3; background:linear-gradient(#fffaff 0 16%,#4cc9f0 16%); box-shadow:3px 4px 0 #560bad33; }
-    .boba-arrow::before { border-color:#560bad; background:#4361ee; }
-    .boba-arrow:hover:not(:disabled) { background:#e9d9fb; }
-    .mini-page { background:#fff0f8; }
-    .book-cover { background:#4361ee; border-color:#3a0ca3; box-shadow:0 12px 0 #7209b7,0 16px 0 #3a0ca3,0 45px 50px #560bad55; }
-    .paper-half { background:#fffaff; }
-    .leaf-back { background:#fff0f8; }
-    .turn-stage .turn-caption { background:#fff0f8ee; color:#3a0ca3; border-color:#560bad; }
-    .home-hero { background:linear-gradient(135deg,#f9d8ed,#e9d9fb 55%,#d9f5fc); border-color:#b5179e; }
-    .site-header { border-top:5px solid #f72585; }
-    .menu-link { background:#7209b7; box-shadow:3px 4px 0 #f72585; }
-    .menu-link:hover { background:#480ca8; }
-    .part-label { background:#3f37c9; }
-    .site-header a:hover,.site-footer a:hover { color:#b5179e; }
-    .site-footer { border-top-color:#f72585; }
-    .drink-card:hover { border-color:#4361ee; box-shadow:6px 9px 0 #4895ef; }
+    /* Color roles: pale surfaces, deep text, purple actions, cyan badges, pink accents. */
+    :root {
+      --page-bg:#fff0f8;
+      --surface:#fffaff;
+      --surface-soft:#f3eafa;
+      --text:#3a0ca3;
+      --primary:#7209b7;
+      --primary-hover:#560bad;
+      --border:#480ca8;
+      --badge-bg:#4cc9f0;
+      --accent:#f72585;
+      --on-primary:#ffffff;
+      --shadow:rgba(58,12,163,.16);
+    }
+    body { color:var(--text); background-color:var(--page-bg); }
+    main { background:var(--surface); border-color:var(--surface-soft); box-shadow:0 12px 45px var(--shadow); }
+    h1,h2,h3,.home-hero h1,.shop-name,.topping-card h3 { color:var(--text); }
+    .site-header,.site-footer { background:var(--surface-soft); border-color:var(--border); color:var(--text); }
+    .site-header { border-top:4px solid var(--accent); }
+    .site-header nav a,.site-footer a { color:var(--text); }
+    .site-header a:hover,.site-footer a:hover { color:var(--primary); }
+    .site-header a:focus-visible,.site-footer a:focus-visible,.menu-link:focus-visible,.boba-arrow:focus-visible { outline-color:var(--text); }
+    .home-hero { background:var(--surface-soft); border-color:var(--border); }
+    .menu-link { background:var(--primary); color:var(--on-primary); box-shadow:3px 4px 0 var(--border); }
+    .menu-link:hover { background:var(--primary-hover); }
+    .page-part,.drink-card,.topping-card { border-color:var(--border); }
+    .page-part,.drink-card { box-shadow:4px 4px 0 var(--border); }
+    .drink-card:hover { border-color:var(--primary); box-shadow:6px 9px 0 var(--border); }
+    .tea-part,.jelly-part,.details-part { background:var(--surface-soft); }
+    .part-label,.price { background:var(--badge-bg); color:var(--text); }
+    .drink-card,.topping-card,.option-block { background:var(--surface); }
+    .customize { background:var(--page-bg); }
+    .details-part .shop-info section { background:var(--surface); }
+    .details-part .shop-info .deal { background:var(--page-bg); border-top:3px solid var(--accent); }
+    .book-status,footer { color:var(--text); }
+    .site-footer { border-top-color:var(--accent); }
+    .site-footer .footer-copyright { border-color:var(--border); }
+    .boba-arrow { border-color:var(--border); color:var(--text); background:linear-gradient(var(--surface) 0 16%,var(--badge-bg) 16%); box-shadow:3px 4px 0 var(--shadow); }
+    .boba-arrow::before { border-color:var(--border); background:var(--accent); }
+    .boba-arrow:hover:not(:disabled) { background:var(--surface-soft); }
+    .mini-page { background:var(--page-bg); }
+    .book-cover { background:var(--primary); border-color:var(--border); box-shadow:0 12px 0 var(--primary-hover),0 16px 0 var(--border),0 45px 50px var(--shadow); }
+    .paper-half { background:var(--surface); }
+    .leaf-back { background:var(--surface-soft); }
+    .turn-stage .turn-caption { background:var(--surface); color:var(--text); border-color:var(--border); }
 </style>
 </head>
 <body>
@@ -601,6 +604,7 @@ body.book-ready { padding-left:70px; padding-right:70px; }
 })();
 </script></body>
 </html>
+
 
 
 
